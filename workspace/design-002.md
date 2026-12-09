@@ -1,0 +1,7 @@
+# Round 2 design, recorded before reading the DPD measurements
+
+Target solar cycle 23, 1996-08-01 inclusive through 2008-12-01 exclusive. Test the published-in-round-1 contrast using Debrecen Photoheliographic Data (DPD), an area observable without multiplication by daily international sunspot number. Use the archived annual files from NOAA/NCEI. No search across cycles or selection by resulting sign.
+
+Primary measure: sum corrected whole-spot group areas by sign of heliographic group latitude, splitting exact equator equally. Include catalogued spotless observations; keep missing days missing. Use every usable DPD daily observation; take monthly means over valid days, with equal weight per month as in round 1. Require coverage in every month for an unfilled whole-cycle result. Compute the three quartile lags and the north-minus-south interquartile duration. Audit group totals against disk totals if supplied, and inspect station provenance and observing coverage. Flag any deviations needed by the file format.
+
+Sensitivity: repeat with each group given unit weight; use only Debrecen and Gyula observatory days as a source-restricted area check; compare monthly coverage, flag months below 10 observed days, and test actual calendar-day weighting. For a restricted sample with empty months, report them and label any interpolated result separately. Report estimates in months alongside both earlier series. Agreement in direction and agreement in magnitude are separate questions; report continuous differences, no significance or discovery threshold.

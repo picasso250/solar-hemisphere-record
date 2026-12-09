@@ -1,0 +1,14 @@
+name,url,bytes,sha256
+format.txt,https://solarcyclescience.com/AR_Database/format.txt,1463,c23dcfceb277ee8b6c6db89456cb029837bf214a6894f2d1c502af758d990e4b
+g2008.txt,https://solarcyclescience.com/AR_Database/g2008.txt,9150,414a0c59a25d881977f23c55d94526541b3efbaac0f6357319532dd704fa1b96
+g2009.txt,https://solarcyclescience.com/AR_Database/g2009.txt,9225,10f1ec681d55c748c758896c9e188ef447631520e70e669689bd9d484da15679
+g2010.txt,https://solarcyclescience.com/AR_Database/g2010.txt,46725,f8daef01187694a675f9684189160b4d1dd0a603a83362bd0198dc3702eec6ce
+g2011.txt,https://solarcyclescience.com/AR_Database/g2011.txt,134100,40539adb47738ef9f42c8e2bec0a8ff7e5c91e124739b7c53da1abc0b6770e48
+g2012.txt,https://solarcyclescience.com/AR_Database/g2012.txt,138600,24eaafce2a9f2eb339a7463320fd2985d990456c7a0d2bf4898172f7ef8f6fba
+g2013.txt,https://solarcyclescience.com/AR_Database/g2013.txt,159075,37deb8c0269086aa28640a72a766dadaa122b9022514796a8e290e477ff462b3
+g2014.txt,https://solarcyclescience.com/AR_Database/g2014.txt,183150,521fe21da856aa1a7d587ee6162cbb54591eaffc506656ff91258dabd123393f
+g2015.txt,https://solarcyclescience.com/AR_Database/g2015.txt,115800,2934c49a37afb886a429c586d84b15e4ceb9f67cfa342466774e932fa76507a6
+g2016.txt,https://solarcyclescience.com/AR_Database/g2016.txt,68250,5ca0236447992db4f3bfe66b0249e3b33afdca78b1117cdebaf8386f9b2fe68d
+g2017.txt,https://solarcyclescience.com/AR_Database/g2017.txt,35775,de84458077daf6023041708b7d9d23b3939ba2829e010d1d655693d27e2dcf40
+g2018.txt,https://solarcyclescience.com/AR_Database/g2018.txt,12075,ae95e5d94eeaf6ee841e0d87e832fd4937515b857bc55c16619ce77ee03b4eec
+g2019.txt,https://solarcyclescience.com/AR_Database/g2019.txt,7275,adf81ef6233f7d1f0f3afeba5b9243e1563d44961b7f96432cfeef9c66c20720
