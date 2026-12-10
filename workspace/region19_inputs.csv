@@ -1,0 +1,5 @@
+name,url,bytes,sha256
+format.txt,https://solarcyclescience.com/AR_Database/format.txt,1463,c23dcfceb277ee8b6c6db89456cb029837bf214a6894f2d1c502af758d990e4b
+g1957.txt,https://solarcyclescience.com/AR_Database/g1957.txt,368980,bd28176802ca59a390b9a86202f396d62bd9cdad920c3efac5c9e9856b29d8ce
+g1958.txt,https://solarcyclescience.com/AR_Database/g1958.txt,381216,a245677a5420306b714d63fdb94e6a65da32896e958ddd9ca2a3aee00213a8f1
+g1959.txt,https://solarcyclescience.com/AR_Database/g1959.txt,343064,dd37dff6887e9c0482e7b8addb33023a9d28e26ebfe9d1e19cd90d47104bb722
