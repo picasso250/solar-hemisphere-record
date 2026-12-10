@@ -51,10 +51,11 @@ def inputs(fetch):
             else:
                 time = datetime.strptime(line[:8] + line[9:15], "%Y%m%d%H%M%S") + timedelta(hours=5)
                 lon, lat, area = line[33:36], line[39:42], line[52:56]
+            count = line[64:67] if name.startswith("1957") else line[58:61]
             usno.append((time, float(lon.replace(" ", "")), float(lat.replace(" ", "")),
-                         int(area) if area.strip() else np.nan))
+                         int(area) if area.strip() else np.nan, int(count) if count.strip() else np.nan))
     cols = ["time", "lon", "lat", "area"]
-    usno = pd.DataFrame(usno, columns=cols)
+    usno = pd.DataFrame(usno, columns=[*cols, "spot_count"])
     bad = usno.loc[usno.area.isna(), "time"]
     usno = usno.loc[~usno.time.isin(bad)]
     rgo = pd.DataFrame(rgo, columns=[*cols, "gid"])
